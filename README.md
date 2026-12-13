@@ -16,7 +16,7 @@
 
 ---
 
-### 🧬 About me
+### About me
 
 ```rust
 const WORKING_ON: &[&str] = &["Solana", "Rust", "Distributed systems"];
@@ -36,7 +36,7 @@ const FUN_FACT: &str = "Quantum physics, time dilation, entropy & Hawking radiat
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
 </p>
 
-### 📊 GitHub stats
+### GitHub stats
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=nagaprasadvr&hide_border=true&background=0d1117&ring=9945FF&fire=14F195&currStreakLabel=14F195&sideLabels=c9d1d9&dates=8b949e&stroke=30363d&currStreakNum=c9d1d9&sideNums=c9d1d9" alt="GitHub streak" />
