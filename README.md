@@ -25,7 +25,7 @@ const ASK_ME_ABOUT: &[&str] = &["Solana", "Rust", "Go", "Cybersecurity", "Web3"]
 const FUN_FACT: &str = "Quantum physics, time dilation, entropy & Hawking radiation live rent-free in my head";
 ```
 
-### 🛠️ Tech stack
+### Tech stack
 
 <p>
   <img src="https://img.shields.io/badge/Solana-9945FF?style=flat-square&logo=solana&logoColor=white" alt="Solana" />
@@ -42,11 +42,11 @@ const FUN_FACT: &str = "Quantum physics, time dilation, entropy & Hawking radiat
   <img src="https://streak-stats.demolab.com?user=nagaprasadvr&hide_border=true&background=0d1117&ring=9945FF&fire=14F195&currStreakLabel=14F195&sideLabels=c9d1d9&dates=8b949e&stroke=30363d&currStreakNum=c9d1d9&sideNums=c9d1d9" alt="GitHub streak" />
 </p>
 
-### 🔷 Contributing to [Blueshift](https://blueshift.gg)
+### Contributing to [Blueshift](https://blueshift.gg)
 
 Open-source Solana education and tooling with the [blueshift-gg](https://github.com/blueshift-gg) team.
 
-🔀 [My Blueshift contributions](https://github.com/search?q=org%3Ablueshift-gg+author%3Anagaprasadvr+is%3Apr+is%3Amerged&type=pullrequests)
+[My Blueshift contributions](https://github.com/search?q=org%3Ablueshift-gg+author%3Anagaprasadvr+is%3Apr+is%3Amerged&type=pullrequests)
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=nagaprasadvr&label=profile%20views&color=161b22&style=flat-square" alt="Profile views" />
